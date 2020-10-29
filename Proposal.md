@@ -19,7 +19,7 @@ Different users will have different navigable links based on the type of photos 
 
 
 
-
+# UI Mock-up 
 
 
 
