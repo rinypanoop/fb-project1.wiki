@@ -52,9 +52,9 @@ Data Store:
 {
 	"user_id": "10233",
 	"image_url": "https://cloud.google.com/imagesfb/10233/flower.jpeg",
-	"labels": ["Flower", "Flowering Plant", "Petal", "Plant", "Pink"],
+	"labels": ["Flower", "Flowering Plant", "Petal", "Plant"],
 	 "fb_post_date": "02/04/2020"
 }
 ```
 
-
+![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/6.png)
