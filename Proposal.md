@@ -14,7 +14,7 @@ Different users will have different navigable links based on the type of photos 
 5. The app will fetch the images from FB stored in Google data store and run the Google Vision analytics. These results from the analytics will provide us labels which will be stored in the database along with the user's facebook ID and the URL of the respective photo. This will help us to avoid storing same image again in the db.
 6. The labels which are more than 90%, will help to build the navigable links on the left panel dynamically.
 7. Once the analytics is completed, the app will prepare the left menu (label) options dynamically which is now ready to be displayed on the app page for the user to view and select.
-8. Users can now select a label from the left menu which will load the corresponding images on the right panel, along with an option to share it on the Instagram.
+8. Users can now select a label from the left menu which will load the corresponding images on the right panel, along with an option to share a tweet on the Twitter.
 
 
 
