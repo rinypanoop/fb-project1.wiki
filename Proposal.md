@@ -46,6 +46,7 @@ Data Store:
 	"image_url": "https://cloud.google.com/imagesfb/10233/flower.jpeg",
 	"labels": ["Flower", "Flowering Plant", "Petal", "Plant", "Pink"],
 	 "fb_post_date": "02/04/2020"
-}```
+}
+```
 
 
