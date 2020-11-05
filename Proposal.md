@@ -1,7 +1,7 @@
 
 # **Purpose:**
 
-We intend to build a web app "FB-AI COMPANION", wherein Facebook users have an option of running AI on their photos, retrieved from their fb account. The Google Vision API is used to run Computer Vision Analysis on those user-photos. The labels which have 90% or above match from the google analysis will be  stored in the Google Datastore, along with the URL of the respective photos.  These labels will be dynamically provided as a navigable link on the left panel of the app. Users of this app can navigate to these labels and view respective photos. User also has an option to provide a date range to be able to view photos from within that range. User also has an option of sharing any selected photo to Instagram.
+We intend to build a web app "FB-AI COMPANION", wherein Facebook users have an option of running AI on their photos, retrieved from their fb account. The Google Vision API is used to run Computer Vision Analysis on those user-photos. The labels which have 90% or above match from the google analysis will be  stored in the Google Datastore, along with the URL of the respective photos.  These labels will be dynamically provided as a navigable link on the left panel of the app. Users of this app can navigate to these labels and view respective photos. User also has an option to provide a date range to be able to view photos from within that range. User also has an option of sharing any selected photo to Twitter.
 
 # Highlights: 
 Different users will have different navigable links based on the type of photos they have. The app is not maintaining any hard-coded navigable link. 
@@ -26,6 +26,6 @@ Different users will have different navigable links based on the type of photos 
 
 ![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/1.png)
 
-![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/2.png)
+![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/4.png)
 
-![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/3.png)
+![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/5.png)
