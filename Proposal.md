@@ -41,7 +41,8 @@ Different users will have different navigable links based on the type of photos 
 
 
 Data Store:
-```{
+```
+{
 	"user_id": "10233",
 	"image_url": "https://cloud.google.com/imagesfb/10233/flower.jpeg",
 	"labels": ["Flower", "Flowering Plant", "Petal", "Plant", "Pink"],
