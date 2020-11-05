@@ -40,7 +40,14 @@ Different users will have different navigable links based on the type of photos 
 ![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/5.png)
 
 
+
+# Sample data store:
+
+![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/6.png)
+
+
 Data Store:
+
 ```
 {
 	"user_id": "10233",
