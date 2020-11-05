@@ -57,4 +57,4 @@ Data Store:
 }
 ```
 
-![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/6.png)
+![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/7.png)
