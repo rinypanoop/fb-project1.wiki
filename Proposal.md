@@ -26,6 +26,10 @@ Different users will have different navigable links based on the type of photos 
 
 ![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/1.png)
 
+
+
 ![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/4.png)
+
+
 
 ![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/5.png)
