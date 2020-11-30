@@ -1,4 +1,4 @@
-Name - Project 1
+Name - fb-project1
 
 App URL - https://fb-project1-296502.uc.r.appspot.com
 
