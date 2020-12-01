@@ -6,6 +6,7 @@ The application was deployed successfully. But after the number of records incre
 
 This screen shot is showing the error log view from GAE dashboard.
 
+![https://github.com/rinypanoop/fb-project1/blob/main/screenshots/special_issue_index_console_log.png](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/special_issue_index_console_log.png)
 
 Solution:
 
