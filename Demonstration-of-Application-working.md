@@ -22,6 +22,10 @@ Displaying labels and images according to the date range from facebook:
 
 ![https://user-images.githubusercontent.com/71725293/100710552-bcaafa00-3364-11eb-9061-9236b8d234f7.png](https://user-images.githubusercontent.com/71725293/100710552-bcaafa00-3364-11eb-9061-9236b8d234f7.png)
 
-Sharing selected image to Tweeter
+Sharing selected image to Twitter:
 
 ![https://user-images.githubusercontent.com/71725293/100710566-c0d71780-3364-11eb-946f-73ff3fd51cb5.png](https://user-images.githubusercontent.com/71725293/100710566-c0d71780-3364-11eb-946f-73ff3fd51cb5.png)
+
+Image posted in twitter as URL:
+
+![https://user-images.githubusercontent.com/71725293/100710570-c2084480-3364-11eb-8c6a-8f650f6a15fd.png](https://user-images.githubusercontent.com/71725293/100710570-c2084480-3364-11eb-8c6a-8f650f6a15fd.png)
