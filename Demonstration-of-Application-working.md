@@ -1,10 +1,10 @@
-This page provides the demo of our app with the help of following illustrative screenshots.
+### This page provides the demo of our app with the help of following illustrative screenshots.
 
-Link to the App: https://fb-project1-296502.uc.r.appspot.com/ 
+Link to the App: https://fb-project1-296502.uc.r.appspot.com/
 
 YouTube video of App Demo: https://www.youtube.com/watch?v=r2m2euY9nwc
 
-App Demonstration:
+### App Demonstration:
 
 Home page of App- Facebook AI Companion:
 
@@ -29,3 +29,12 @@ Sharing selected image to Twitter:
 Image posted in twitter as URL:
 
 ![https://user-images.githubusercontent.com/71725293/100710570-c2084480-3364-11eb-8c6a-8f650f6a15fd.png](https://user-images.githubusercontent.com/71725293/100710570-c2084480-3364-11eb-8c6a-8f650f6a15fd.png)
+
+Posted image (click on the URL):
+
+![https://user-images.githubusercontent.com/71725293/100711795-a605a280-3366-11eb-95fb-0078a66d8ce7.png](https://user-images.githubusercontent.com/71725293/100711795-a605a280-3366-11eb-95fb-0078a66d8ce7.png)
+
+Previously posted images on facebook account:
+
+![https://user-images.githubusercontent.com/71725293/100712082-0dbbed80-3367-11eb-89bb-7ea104553966.png](https://user-images.githubusercontent.com/71725293/100712082-0dbbed80-3367-11eb-89bb-7ea104553966.png)
+
