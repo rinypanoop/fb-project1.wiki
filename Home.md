@@ -3,10 +3,10 @@ Introduction:
 Project 1: FB - AI COMPANION
 
 Team Members: 
-Riny George
-Apurva Siddappa Raj
-Krishna Tank
-Veena Mamidi
+*Riny George
+*Apurva Siddappa Raj
+*Krishna Tank
+*Veena Mamidi
 
 Course Number:
 CS 651 Web Systems (Prof. Lynne Grewe)
