@@ -39,7 +39,7 @@ Previously posted images on facebook account:
 
 ![https://user-images.githubusercontent.com/71725293/100712082-0dbbed80-3367-11eb-89bb-7ea104553966.png](https://user-images.githubusercontent.com/71725293/100712082-0dbbed80-3367-11eb-89bb-7ea104553966.png)
 
-**User 2:**
+### **User 2:**
 
 Upload a new picture in the profile :
 
