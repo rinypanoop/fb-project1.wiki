@@ -1,4 +1,4 @@
-### This page provides the demo of our app with the help of following illustrative screenshots.
+### This page provides the demo of our app with the help of the following illustrative screenshots.
 
 Link to the App: https://fb-project1-296502.uc.r.appspot.com/
 
@@ -10,7 +10,7 @@ Home page of App- Facebook AI Companion:
 
 ![https://user-images.githubusercontent.com/71725293/100710343-6a69d900-3364-11eb-8098-0532bbcb8c86.png](https://user-images.githubusercontent.com/71725293/100710343-6a69d900-3364-11eb-8098-0532bbcb8c86.png)
 
-User 1:
+**User 1:**
 Login with Facebook ID:
 
 ![https://user-images.githubusercontent.com/71725293/100710363-72c21400-3364-11eb-9371-5314fab2f22b.png](https://user-images.githubusercontent.com/71725293/100710363-72c21400-3364-11eb-9371-5314fab2f22b.png)
@@ -39,7 +39,7 @@ Previously posted images on facebook account:
 
 ![https://user-images.githubusercontent.com/71725293/100712082-0dbbed80-3367-11eb-89bb-7ea104553966.png](https://user-images.githubusercontent.com/71725293/100712082-0dbbed80-3367-11eb-89bb-7ea104553966.png)
 
-User 2:
+**User 2:**
 
 Upload a new picture in the profile :
 
