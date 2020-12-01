@@ -24,7 +24,7 @@ This screen shot is showing the indexes in data store.
 
 **Entities Created:** User
 
-**Fields: **
+**Fields:**
 
 1. Id - Primary key/ unique identifier automatically generated.
 2. created_on - Date of creation of the data row
