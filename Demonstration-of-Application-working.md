@@ -4,3 +4,24 @@ Link to the App: https://fb-project1-296502.uc.r.appspot.com/
 
 YouTube video of App Demo: https://www.youtube.com/watch?v=r2m2euY9nwc
 
+App Demonstration:
+
+Home page of App- Facebook AI Companion:
+
+![https://user-images.githubusercontent.com/71725293/100710343-6a69d900-3364-11eb-8098-0532bbcb8c86.png](https://user-images.githubusercontent.com/71725293/100710343-6a69d900-3364-11eb-8098-0532bbcb8c86.png)
+
+Login with Facebook ID:
+
+![https://user-images.githubusercontent.com/71725293/100710363-72c21400-3364-11eb-9371-5314fab2f22b.png](https://user-images.githubusercontent.com/71725293/100710363-72c21400-3364-11eb-9371-5314fab2f22b.png)
+
+Select the date range:
+
+![https://user-images.githubusercontent.com/71725293/100710395-7fdf0300-3364-11eb-8c9a-6738b8550934.png](https://user-images.githubusercontent.com/71725293/100710395-7fdf0300-3364-11eb-8c9a-6738b8550934.png)
+
+Displaying labels and images according to the date range from facebook:
+
+![https://user-images.githubusercontent.com/71725293/100710552-bcaafa00-3364-11eb-9061-9236b8d234f7.png](https://user-images.githubusercontent.com/71725293/100710552-bcaafa00-3364-11eb-9061-9236b8d234f7.png)
+
+Sharing selected image to Tweeter
+
+![https://user-images.githubusercontent.com/71725293/100710566-c0d71780-3364-11eb-946f-73ff3fd51cb5.png](https://user-images.githubusercontent.com/71725293/100710566-c0d71780-3364-11eb-946f-73ff3fd51cb5.png)
