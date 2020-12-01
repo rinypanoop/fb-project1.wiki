@@ -34,3 +34,4 @@ This screen shot is showing the indexes in data store.
 6. labels - Labels from google vision, which are having score more than 98%.
 
 
+![https://github.com/rinypanoop/fb-project1/blob/main/screenshots/entities.png](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/entities.png)
