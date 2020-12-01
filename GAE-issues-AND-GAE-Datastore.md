@@ -14,7 +14,7 @@ Created  [YAML](https://github.com/rinypanoop/fb-project1/blob/main/src/main/web
 
 This screen shot is showing the indexes in data store.
 
-
+![https://github.com/rinypanoop/fb-project1/blob/main/screenshots/special_issue_indexing_log.png](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/special_issue_indexing_log.png)
 
 
 Part 2 -
