@@ -23,6 +23,7 @@ This screen shot is showing the indexes in data store.
 ***
 
 **Entities Created:** User
+
 **Fields: **
 
 1. Id - Primary key/ unique identifier automatically generated.
