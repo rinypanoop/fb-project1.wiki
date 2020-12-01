@@ -23,6 +23,13 @@ This screen shot is showing the indexes in data store.
 ***
 
 **Entities Created:** User
+**Fields: **
 
+1. Id - Primary key/ unique identifier automatically generated.
+2. created_on - Date of creation of the data row
+3. fb_image_id - Unique facebook image id used to check if images is already stored in data store (To avoid storing duplicate FB photo).  
+4. fb_post_date - FB photo post date.
+5. image_url - FB image URL
+6. labels - Labels from google vision, which are having score more than 98%.
 
 
