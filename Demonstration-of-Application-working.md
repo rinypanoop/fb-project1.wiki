@@ -41,10 +41,10 @@ Previously posted images on facebook account:
 
 User 2:
 
-Upload a new picture in the profile 👍 
+Upload a new picture in the profile :
 
 ![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/fb%20pik%20post.JPG)
 
-Check if the picture is displayed in the application:
+Check if the picture is displayed in the application: 
 
 ![](https://github.com/rinypanoop/fb-project1/blob/main/screenshots/fb%20project%20ss.JPG)
