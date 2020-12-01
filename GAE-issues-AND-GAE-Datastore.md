@@ -1,4 +1,4 @@
-GAE issues
+# GAE issues
 
 ***
 
@@ -18,7 +18,7 @@ This screen shot is showing the indexes in data store.
 
 
 
+# Data Store
 
-
-Part 2 -
+***
 
