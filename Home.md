@@ -1,4 +1,4 @@
-Introduction:
+
 
 Project 1: FB - AI COMPANION
 
